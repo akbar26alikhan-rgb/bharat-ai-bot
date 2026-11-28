@@ -1,0 +1,6 @@
+{
+  "name": "BharatTrade AI",
+  "description": "Indian stock market intelligence, multi-segment market data engine, technical analysis, and paper trading platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

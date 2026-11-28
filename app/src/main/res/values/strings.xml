@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">BharatTrade AI</string>
+    <string name="nav_markets">Markets</string>
+    <string name="nav_watchlists">Watchlists</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_providers">Providers</string>
+    <string name="badge_simulated">SIMULATED</string>
+    <string name="badge_delayed">DELAYED</string>
+    <string name="badge_cached">CACHED</string>
+    <string name="badge_live">LIVE</string>
+    <string name="disclaimer_simulated_short">Simulated Indian market data — not live exchange prices</string>
+    <string name="disclaimer_no_live_trading">Paper research mode only. Live order routing is disabled.</string>
+    <string name="action_refresh">Refresh quotes</string>
+    <string name="action_toggle_theme">Toggle dark or light theme</string>
+    <string name="action_new_watchlist">New watchlist</string>
+    <string name="action_back">Navigate back</string>
+    <string name="search_placeholder">Search NSE, BSE, F&amp;O, MCX, ISIN…</string>
+    <string name="empty_watchlist_title">No instruments in this watchlist</string>
+    <string name="empty_watchlist_hint">Search NSE, BSE, indices, or derivatives to track symbols here.</string>
+    <string name="empty_search_title">No matching instruments</string>
+    <string name="empty_search_hint">Try a different symbol, company name, ISIN, or clear exchange filters.</string>
+</resources>
